@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+
+# Data & model artifacts (kept out of the repo)
+data/*
+!data/.gitkeep
+*.bw
+*.bigWig
+*.bedGraph
+*.fa
+*.fasta
+*.fai
+*.gtf
+*.gtf.gz
+*.bam
+*.sam
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.h5
+
+# Outputs
+outputs/
+runs/
+logs/
+*.log
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

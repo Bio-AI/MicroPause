@@ -1,0 +1,13 @@
+torch
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+pyBigWig
+pyfaidx
+pysam
+pyyaml
+tqdm
+captum
