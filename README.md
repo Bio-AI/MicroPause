@@ -1,4 +1,4 @@
-# 细菌 RNA polymerase pausing 正式复现工作区
+# 细菌 RNA polymerase pausing 复现工作区
 
 研究对象为 *Escherichia coli* MG1655 与 *Bacillus subtilis* 168。正式主线是：SRA → FASTQ → trim/alignment → RNA链校正3′端counts → paraclu/shared summit → 201 bp matched negative → block50kb + strict500 → RF/LR/CNN → 模型解释 → 双向跨物种 → Figure 1–6。
 
