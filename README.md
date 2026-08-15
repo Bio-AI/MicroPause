@@ -1,58 +1,20 @@
-# MicroPause
+# 细菌 RNA polymerase pausing 正式复现工作区
 
-Deep-learning model for identifying RNA polymerase pausing sites in microbes
-at single-nucleotide resolution. This repository includes the model code and
-the analysis code used for the accompanying manuscript.
+研究对象为 *Escherichia coli* MG1655 与 *Bacillus subtilis* 168。正式主线是：SRA → FASTQ → trim/alignment → RNA链校正3′端counts → paraclu/shared summit → 201 bp matched negative → block50kb + strict500 → RF/LR/CNN → 模型解释 → 双向跨物种 → Figure 1–6。
 
-> Status: early development. The repository layout is stable; individual
-> modules are being migrated from the private working repository.
+## 先看三份中文文件
 
-## Repository layout
+1. `00_docs/project_guide.md`：项目目标、目录和复现边界；
+2. `00_docs/workflow.tsv`：从输入到代码再到输出的阶段关系；
+3. `00_docs/file_catalog.tsv`：逐文件用途、直接输入、输出、保留与GitHub策略。
 
-```
-MicroPause/
-├── micropause/            # core python package (model, data, training)
-│   ├── model.py           # network architecture
-│   ├── data.py            # dataset / bigwig & fasta loading
-│   ├── train.py           # training loop
-│   ├── predict.py         # inference on new windows / genomes
-│   ├── interpret.py       # DeepSHAP / contribution-score utilities
-│   └── utils.py
-├── configs/               # YAML configs for training & evaluation
-├── pipeline/              # manuscript reproduction code (run in order)
-│   ├── 1_data_preparation/
-│   ├── 2_training/
-│   ├── 3_evaluation/
-│   ├── 4_model_explanation/
-│   └── 5_figures/
-├── notebooks/             # exploratory notebooks
-├── tests/
-└── docs/
-```
+## 顶层目录
 
-## Installation
+- `01_metadata`：9个正式样本的统一样本表；
+- `02_reference`：两物种FASTA、注释、FAI和Bowtie2索引；
+- `03_workflow`：唯一正式代码，连续编号00–07；
+- `04_data`：SRA、FASTQ、trimmed FASTQ、BAM和冻结201 bp输入；
+- `05_results`：pause sites、模型、解释、跨物种和Figure 1–6；
+- `06_environment`：环境和依赖说明；
+- `07_audit`：迁移、校验和执行证据。
 
-```bash
-conda env create -f environment.yml
-conda activate micropause
-pip install -e .
-```
-
-## Quick start
-
-TODO: add a minimal end-to-end example (download example bigWig/fasta,
-run prediction, plot a pausing profile).
-
-## Data
-
-Raw sequencing data and reference genomes are **not** stored in this
-repository. See `pipeline/1_data_preparation/README.md` for accession
-numbers and download instructions.
-
-## Citation
-
-TODO: add citation once the manuscript is available.
-
-## License
-
-MIT (see `LICENSE`).
