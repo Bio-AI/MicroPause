@@ -1,0 +1,13 @@
+species	metric	value
+ecoli	TU_transcript_candidate_rows	29344
+ecoli	reference_GFF_CDS_interior_rows_added	4232
+ecoli	CDS_not_eligible_length_le_100	108
+bsubtilis	TU_transcript_candidate_rows	25514
+bsubtilis	reference_GFF_CDS_interior_rows_added	4229
+bsubtilis	CDS_not_eligible_length_le_100	11
+ecoli	formal_pause_input_rows	35120
+ecoli	formal_pause_assigned_rows	23338
+ecoli	formal_pause_unassigned_rows	11782
+bsubtilis	formal_pause_input_rows	22212
+bsubtilis	formal_pause_assigned_rows	20246
+bsubtilis	formal_pause_unassigned_rows	1966

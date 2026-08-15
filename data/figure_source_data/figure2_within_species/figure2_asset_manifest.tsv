@@ -1,0 +1,15 @@
+asset
+f2_1_ecoli_roc.pdf
+f2_1_ecoli_roc.png
+f2_2_ecoli_precision_recall.pdf
+f2_2_ecoli_precision_recall.png
+f2_3_bsubtilis_roc.pdf
+f2_3_bsubtilis_roc.png
+f2_4_bsubtilis_precision_recall.pdf
+f2_4_bsubtilis_precision_recall.png
+f2_5_test_auroc_by_model.pdf
+f2_5_test_auroc_by_model.png
+f2_precision_recall_curve_source.tsv
+f2_roc_curve_source.tsv
+f2_test_metric_source.tsv
+figure2_input_manifest.tsv

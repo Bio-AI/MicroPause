@@ -18,3 +18,4 @@
 - `06_environment`：环境和依赖说明；
 - `07_audit`：迁移、校验和执行证据。
 
+`/data/szhao_data/03_Bacterial`仍是只读旧证据库，本项目迁移不修改它。大型原始数据、BAM、模型和数组不上传GitHub。

@@ -1,0 +1,14 @@
+{
+  "figure": "Figure 5: cross-species transfer",
+  "style": "restrained NAR-inspired standalone panels",
+  "panels": [
+    "F5-1a",
+    "F5-1b",
+    "F5-2a",
+    "F5-2b",
+    "F5-3"
+  ],
+  "F5-1": "Filled points are the target species within-species Test AUROC; open points are the cross-species transfer AUROC on that same target Test set. Both are shown as point estimates because only the transfer calculation currently has stored block-bootstrap intervals.",
+  "F5-2": "Each feature set contains its source-species Test AUROC and the frozen zero-shot target-Test AUROC. The plot is intentionally point-estimate-only; its role is direct within-versus-transfer comparison across all 12 RF feature sets.",
+  "F5-3": "The matched E. coli condition averages three independent downsampled subsets; whiskers are 1,000 target-genomic 50-kb block-bootstrap 95% CIs."
+}

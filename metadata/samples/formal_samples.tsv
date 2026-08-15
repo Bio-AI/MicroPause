@@ -1,0 +1,10 @@
+species	run_accession	sample_label	assay	trim_profile	include_mainline
+ecoli	SRR1232430	E. coli NET-seq	NET-seq	ecoli_linker	1
+ecoli	SRR1603659	E. coli RNET-seq	RNET-seq	ecoli_linker	1
+ecoli	SRR24324338	E. coli RNET-seq replicate 1	RNET-seq	ecoli_linker	1
+ecoli	SRR24324339	E. coli RNET-seq replicate 2	RNET-seq	ecoli_linker	1
+ecoli	SRR24324340	E. coli RNET-seq replicate 3	RNET-seq	ecoli_linker	1
+bsubtilis	SRR1232437	B. subtilis NET-seq	NET-seq	bsubtilis_netseq	1
+bsubtilis	SRR10987374	B. subtilis RNET-seq replicate 1	RNET-seq	bsubtilis_cut5_6	1
+bsubtilis	SRR10987373	B. subtilis RNET-seq replicate 2	RNET-seq	bsubtilis_cut5_6	1
+bsubtilis	SRR10987372	B. subtilis RNET-seq replicate 3	RNET-seq	bsubtilis_cut5_6	1

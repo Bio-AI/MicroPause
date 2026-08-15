@@ -1,0 +1,7 @@
+species	display_species	split	n_windows	n_blocks	strict_distance_bp	observed_min_cross_split_distance_bp
+ecoli	E. coli	test	10465	14	500	592
+ecoli	E. coli	train	49065	66	500	592
+ecoli	E. coli	val	10196	13	500	592
+bsubtilis	B. subtilis	test	6551	12	500	508
+bsubtilis	B. subtilis	train	31005	60	500	508
+bsubtilis	B. subtilis	val	6594	13	500	508

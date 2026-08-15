@@ -1,0 +1,9 @@
+阶段	阶段名称	直接输入	正式代码	核心操作	主要输出	当前状态
+00	下载测序与参考	01_metadata/samples/formal_samples.tsv、NCBI accession	00_download/download_sra_fastq.sbatch；00_download/prepare_references.sbatch	下载9个正式SRA/FASTQ及两个参考并建立索引	04_data/00_sra；04_data/01_fastq；02_reference	代码已建立；复制数据已验收
+01	预处理、比对与3′端计数	raw FASTQ、reference、trim profile	01_preprocess_align/trim_align.sbatch；extract_rna3end_counts.py；run_rna3end_counts.sbatch	cutadapt、Bowtie2、sorted BAM、MAPQ>=10 RNA链校正3′端计数	04_data/02_trimmed_fastq；03_bam；04_pause_sites/*/rna3end_counts	代码语法通过；复制FASTQ/BAM已验收
+02	pause-site定义	RNA链校正3′端counts	02_pause_sites/call_sample_pause_sites.py；build_consensus_events.py；select_shared_summits.py	paraclu minValue30/l200/density2、summit±10、support>=2、每event一个shared summit	05_results/01_pause_sites	正式代码已迁入
+03	201 bp matched input与冻结split	shared summit、reference	03_model_input/make_positive_windows.py；build_matched_windows.py；freeze_block_split.py	201 bp正窗口、1:1 stratified matched negative、block50kb+strict500	04_data/frozen_inputs	正式代码和冻结输入已验收
+04	物种内模型	冻结201 bp输入及1,827维features	04_models/01_build_features；04_models/02_train_models	RF/LR/CNN同split训练；CNN seeds 42/1/2	05_results/02_models	新工作流结果已完成
+05	模型解释与区域统计	正式模型、features、DeepSHAP输入、annotations	05_interpretation/run_interpretation.sbatch；interpretation_steps.tsv；5个分析子模块	统一入口调度permutation、ablation、shape-kmer、DeepSHAP/TF-MoDISco/Tomtom/HCR和transcript regions	05_results/02_models解释分支；03_interpretation；05_supplementary	统一入口现含全部26步；E. coli独立Test TF-MoDISco及两物种Tomtom执行已补齐；预检锁定输入哈希、软件版本、关键QC和完成标记；默认拒绝覆盖冻结正式结果
+06	双向跨物种	两物种模型、features、frozen Test	06_cross_species下4个Python与4个sbatch	RF/LR/CNN双向迁移、12特征组迁移、block-bootstrap及配对差	05_results/04_cross_species	正式主结果已完成
+07	Figure 1–6	冻结结果与图源表	07_figures下7个绘图/图源脚本及6个sbatch	生成不含panel字母的独立PNG/PDF和小型source TSV	05_results/06_figure_source_data	27张正式小图已完成

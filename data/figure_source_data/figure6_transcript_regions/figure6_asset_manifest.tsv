@@ -1,0 +1,4 @@
+panel	asset	question	source_table
+F6-1	f6_1_transcript_region_scheme	Six mutually exclusive transcript-aware regions and internal-CDS reference	region_definition_v1.md
+F6-2	f6_2_ecoli_region_effects	E. coli pause-occurrence rate ratios relative to internal CDS	f6_region_effects_source.tsv
+F6-3	f6_3_bsubtilis_region_effects	B. subtilis pause-occurrence rate ratios relative to internal CDS	f6_region_effects_source.tsv

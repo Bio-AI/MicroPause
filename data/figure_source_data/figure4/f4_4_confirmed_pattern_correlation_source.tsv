@@ -1,0 +1,19 @@
+validation_pattern	validation_core_consensus	validation_n_seqlets	best_test_pattern	test_core_consensus	test_n_seqlets	tomtom_p	tomtom_bh_q	tomtom_overlap	tomtom_strand	pause_aligned_sequence_cosine	pause_aligned_contribution_pearson	validation_median_midpoint	test_median_midpoint	absolute_center_difference	reciprocal_best	independently_confirmed	strong_one_to_one_replication	species	species_label
+pattern_0	GCAGAGCTGCG	839	pattern_0	GCAGAGCTGCG	806	0.0	0.0	50	+	0.9977564520043196	0.9997712582072416	1.0	1.0	0.0	True	True	True	ecoli	$\it{E.\ coli}$
+pattern_1	GCAGAATGGCGTCC	652	pattern_0	GCAGAGCTGCG	806	0.0	0.0	49	+	0.7228676976334494	0.8182271118737394	2.0	1.0	1.0	False	True	False	ecoli	$\it{E.\ coli}$
+pattern_2	GGAGAGCTGTGCCC	499	pattern_0	GCAGAGCTGCG	806	0.0	0.0	48	+	0.588940674515318	0.8153458087945822	3.0	1.0	2.0	False	True	False	ecoli	$\it{E.\ coli}$
+pattern_4	GGGAAAGCTGCCGCC	243	pattern_0	GCAGAGCTGCG	806	0.0	0.0	50	+	0.6479761879570373	0.686965651376606	1.0	1.0	0.0	False	True	False	ecoli	$\it{E.\ coli}$
+pattern_5	GCAAAGTGCTG	216	pattern_2	GGATAGTTGTGCCC	558	0.0	0.0	47	+	0.8746822720501817	0.9364863742053484	3.0	0.0	3.0	False	True	False	ecoli	$\it{E.\ coli}$
+pattern_6	GGGATTACCATCGCC	85	pattern_6	GGGATAGCCACC	82	0.0	0.0	47	+	0.9574575313336918	0.9930190903654152	-1.0	-4.0	3.0	True	True	True	ecoli	$\it{E.\ coli}$
+pattern_7	GGCCCAGCCAGGCCC	53	pattern_3	GCATAGCCACGCC	361	3.1231817132493234e-10	1.4260792546849643e-09	50	+	0.7644716948894067	0.8692364929809092	-1.0	-1.0	0.0	False	True	False	ecoli	$\it{E.\ coli}$
+pattern_8	GGGAAACCCGTGC	26	pattern_5	GGGCGAGGTGTG	120	7.649136351650654e-06	1.5059237192312225e-05	48	+	0.6097299582790601	0.6565464841343708	0.0	-2.0	2.0	False	True	False	ecoli	$\it{E.\ coli}$
+pattern_0	T	1800	pattern_0	T	1848	0.0	0.0	49	+	0.9999967228937268	0.99999997279694	1.0	0.0	1.0	True	True	True	bsubtilis	$\it{B.\ subtilis}$
+pattern_1	TTTATTTAGCAT	114	pattern_1	TTTATTTGACGT	169	0.0	0.0	48	+	0.9672799492985132	0.9831153145434408	0.0	-2.0	2.0	True	True	True	bsubtilis	$\it{B.\ subtilis}$
+pattern_2	TTATTTGGCATT	76	pattern_1	TTTATTTGACGT	169	0.0	0.0	48	+	0.8074913136091992	0.7257770802569007	0.0	-2.0	2.0	False	True	False	bsubtilis	$\it{B.\ subtilis}$
+pattern_3	ATGGGGAAGAAGATGC	56	pattern_2	ATTGGGGAGGATCAGGCCTTTA	165	0.0	0.0	46	+	0.8106531470052645	0.8970679695759156	2.0	-2.0	4.0	True	True	True	bsubtilis	$\it{B.\ subtilis}$
+pattern_4	TTTATTTGGTGAG	52	pattern_1	TTTATTTGACGT	169	0.0	0.0	48	+	0.8619459076173888	0.8930229563953502	0.0	-2.0	2.0	False	True	False	bsubtilis	$\it{B.\ subtilis}$
+pattern_5	TTGGGAAAGCTCTGCG	52	pattern_2	ATTGGGGAGGATCAGGCCTTTA	165	0.0	0.0	46	+	0.7955208806000894	0.9271328957037204	2.0	-2.0	4.0	False	True	False	bsubtilis	$\it{B.\ subtilis}$
+pattern_6	TTTATTTGAATTTGCTGTTAT	48	pattern_4	TTTATTGGGATT	65	2.8074498281682736e-10	1.5440974054925503e-09	48	+	0.8722507432288241	0.962661858498454	0.0	-2.0	2.0	True	True	True	bsubtilis	$\it{B.\ subtilis}$
+pattern_7	AATGGGGAGGTGCACGCGCAATA	40	pattern_2	ATTGGGGAGGATCAGGCCTTTA	165	0.0	0.0	46	+	0.7020279012830378	0.853011294329364	2.0	-2.0	4.0	False	True	False	bsubtilis	$\it{B.\ subtilis}$
+pattern_8	TAAAGGAGGATCAGGCCTTTT	40	pattern_2	ATTGGGGAGGATCAGGCCTTTA	165	2.557953848736361e-12	1.7905676941154525e-11	46	+	0.6815711052605409	0.7842406236867345	2.0	-2.0	4.0	False	True	False	bsubtilis	$\it{B.\ subtilis}$
+pattern_10	TTATTTTAACGTGCGC	36	pattern_6	TTATTTTAACGTGCGA	32	5.984546191939444e-12	3.8400838064944764e-11	48	+	0.895407093027705	0.964319372659839	0.0	-2.0	2.0	True	True	True	bsubtilis	$\it{B.\ subtilis}$

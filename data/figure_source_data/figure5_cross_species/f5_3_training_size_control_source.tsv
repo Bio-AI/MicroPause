@@ -1,0 +1,10 @@
+model	model_seed	condition	condition_code	train_species	target_species	train_n	n_downsample_subsets	auroc	ci_low	ci_high	bootstrap_replicates	bootstrap_unit
+RF	42	E. coli -> B. subtilis, full training	ecoli_to_bsubtilis_full	ecoli	bsubtilis	49065	1	0.5816272881392305	0.5542536035581811	0.6030056575984646	1000	target genomic 50-kb block
+LR	42	E. coli -> B. subtilis, full training	ecoli_to_bsubtilis_full	ecoli	bsubtilis	49065	1	0.5998178259096809	0.5844529040826506	0.6168913670122981	1000	target genomic 50-kb block
+CNN	42	E. coli -> B. subtilis, full training	ecoli_to_bsubtilis_full	ecoli	bsubtilis	49065	1	0.6399278487969046	0.6161370564108796	0.6634051905347941	1000	target genomic 50-kb block
+RF	42	E. coli -> B. subtilis, training-size matched	ecoli_to_bsubtilis_matched	ecoli	bsubtilis	31005	3	0.5726022608558807	0.5456660741371981	0.5941404553792586	1000	target genomic 50-kb block
+LR	42	E. coli -> B. subtilis, training-size matched	ecoli_to_bsubtilis_matched	ecoli	bsubtilis	31005	3	0.5942366275820437	0.5770118049129788	0.6132946102892054	1000	target genomic 50-kb block
+CNN	42	E. coli -> B. subtilis, training-size matched	ecoli_to_bsubtilis_matched	ecoli	bsubtilis	31005	3	0.6319911387039158	0.6092924852251109	0.6532381459420563	1000	target genomic 50-kb block
+RF	42	B. subtilis -> E. coli, full training	bsubtilis_to_ecoli_full	bsubtilis	ecoli	31005	1	0.526042535316732	0.5067862803090475	0.54597073610936	1000	target genomic 50-kb block
+LR	42	B. subtilis -> E. coli, full training	bsubtilis_to_ecoli_full	bsubtilis	ecoli	31005	1	0.5167700919559123	0.4955772903633629	0.53669321753254	1000	target genomic 50-kb block
+CNN	42	B. subtilis -> E. coli, full training	bsubtilis_to_ecoli_full	bsubtilis	ecoli	31005	1	0.5719638751152872	0.5576925767502485	0.5859154602558688	1000	target genomic 50-kb block
