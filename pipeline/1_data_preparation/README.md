@@ -1,4 +1,4 @@
-# 1 data preparation
+# 00_download
 
 Download raw data (accessions TBD), build reference indices,
 generate training windows and bigWig tracks.
