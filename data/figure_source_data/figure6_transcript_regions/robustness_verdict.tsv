@@ -1,7 +1,0 @@
-control	species	region	criterion	rate_ratio	rr_ci_low	verdict
-strict_mask	ecoli	tss_proximal_0_49	rate_ratio > 1 and rr_ci_low > 1.2	1.483491058413838	1.3117351765986738	PASS
-density_matched	ecoli	tss_proximal_0_49	rate_ratio > 1 and rr_ci_low > 1.2	2.1515164161737914	1.999085631136603	PASS
-strict_mask	ecoli	leader_post_tss	rate_ratio > 1 and rr_ci_low > 1.2	1.8238211896451768	1.6507610959655539	PASS
-density_matched	ecoli	leader_post_tss	rate_ratio > 1 and rr_ci_low > 1.2	2.1822787664243015	1.9849427085691425	PASS
-strict_mask	ecoli	first_cds_start_0_49	rate_ratio > 1 and rr_ci_low > 1.2	1.7837426752181975	1.5410724502821327	PASS
-density_matched	ecoli	first_cds_start_0_49	rate_ratio > 1 and rr_ci_low > 1.2	2.730218486883609	2.545651994098193	PASS

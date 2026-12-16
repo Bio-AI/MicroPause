@@ -1,8 +1,0 @@
-species	display_species	support_count	n_events	percent_of_retained_events	retained_event_total
-ecoli	E. coli	2	14693	41.831795923015605	35124
-ecoli	E. coli	3	11657	33.18813346999203	35124
-ecoli	E. coli	4	6599	18.7877234939073	35124
-ecoli	E. coli	5	2175	6.19234711308507	35124
-bsubtilis	B. subtilis	2	7487	33.705487777427635	22213
-bsubtilis	B. subtilis	3	10369	46.67987214694098	22213
-bsubtilis	B. subtilis	4	4357	19.61464007563139	22213

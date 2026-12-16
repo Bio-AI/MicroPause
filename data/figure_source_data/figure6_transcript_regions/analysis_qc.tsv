@@ -1,9 +1,0 @@
-species	metric	value
-ecoli	formal_positive_rows	35120
-ecoli	formal_evaluable_pause_rows_exact_support_ge1	35112
-ecoli	formal_evaluable_assigned_to_six_regions	23332
-ecoli	formal_evaluable_unassigned_or_outside_six_regions	11780
-bsubtilis	formal_positive_rows	22212
-bsubtilis	formal_evaluable_pause_rows_exact_support_ge1	22198
-bsubtilis	formal_evaluable_assigned_to_six_regions	20232
-bsubtilis	formal_evaluable_unassigned_or_outside_six_regions	1966

@@ -1,23 +1,60 @@
-# 细菌 RNA polymerase pausing 复现工作区
+# MicroPause
 
-研究对象为 *Escherichia coli* MG1655 与 *Bacillus subtilis* 168。正式主线是：SRA → FASTQ → trim/alignment → RNA链校正3′端counts → paraclu/shared summit → 201 bp matched negative → block50kb + strict500 → RF/LR/CNN → 模型解释 → 双向跨物种 → Figure 1–6。
+MicroPause is an interpretable convolutional neural network
+framework for bacterial transcriptional pause prediction
+from local DNA sequences. It supports the investigation of
+pause-associated sequence features and their cross-species
+transferability between Escherichia coli and Bacillus subtilis.
 
-## 先看三份中文文件
+## Repository structure
 
-1. `docs/project_guide.md`：项目目标、目录和复现边界；
-2. `docs/workflow.tsv`：从输入到代码再到输出的阶段关系；
-3. `docs/file_catalog.tsv`：逐文件用途、直接输入、输出、保留与GitHub策略。
+| Directory | Description |
+|---|---|
+| `workflow/01_ecoli/` | E. coli data preprocessing and dataset construction |
+| `workflow/02_bsub/` | B. subtilis data preprocessing and dataset construction |
+| `workflow/12_figure2_micropause_prediction/` | Within-species prediction and feature ablation |
+| `workflow/13_figure3_micropause_interpretation/` | DeepSHAP attribution and TF-MoDISco analysis |
+| `workflow/14_figure4_cross_species_prediction/` | Reciprocal cross-species prediction and training-size control |
+| `workflow/15_figure5_transferability/` | Sequence features associated with cross-species detection |
+| `environments/` | Software environment and version information |
 
-## 工作流目录结构 (`workflow/`)
+## Software requirements
 
-- `00_download`: 原始测序数据 (SRA/FASTQ) 与参考基因组及索引文件的自动下载与构建；
-- `01_preprocess_align`: 测序接头修剪 (Cutadapt)、序列比对 (Bowtie2) 以及 RNA 3′ 端计数提取；
-- `02_pause_sites`: 样本转录暂停位点识别、一致性事件构建与共有峰值 (Shared Summits) 筛选；
-- `03_model_input`: 匹配序列窗口构建 (201 bp)、正负样本集制作与全基因组冻结划分 (Train/Val/Test Split)；
-- `04_models`: 经典序列/物理化学特征工程提取，以及逻辑回归、随机森林 (RF) 和卷积神经网络 (CNN) 模型训练；
-- `05_interpretation`: 模型可解释性分析 (DeepSHAP、TF-MoDISco、特征消融/置换检验、转录区域特异性统计)；
-- `06_cross_species`: 大肠杆菌与枯草芽孢杆菌之间的跨物种泛化能力测试与特征迁移分析；
-- `07_figures`: 论文 Figure 1 至 Figure 6 全部主图与附图的自动化绘制与复现脚本；
-- `config`: 项目全局路径、环境变量与参数配置。
+The analyses were conducted on Linux using Python, Conda,
+and Slurm. Software versions and environment information
+are provided in [environments/](environments/).
 
+## Data availability
 
+Public sequencing datasets, reference genomes, and additional
+reference data are described in [data_sources.md](data_sources.md).
+
+Cleaned sequence datasets, trained models, and selected
+figure source data are included in the repository.
+
+Raw sequencing reads and large intermediate files are
+not included.
+
+## Running the workflow
+
+Activate the appropriate Conda environment before running
+each analysis script.
+
+For example, Figure 3A can be generated from the included
+summary data using:
+
+```bash
+conda activate ai
+python workflow/13_figure3_micropause_interpretation/00_scripts/05_plot_figure3a.py
+
+```
+
+For Slurm-based execution, the submission helper
+`workflow/submit_job.py` can be used to preview job commands.
+Add `--submit` to submit a job.
+
+The original analysis scripts are organized within the
+`00_scripts/` directory of each workflow section.
+Re-running the complete workflow requires the external
+reference data and intermediate files described in the
+corresponding scripts.

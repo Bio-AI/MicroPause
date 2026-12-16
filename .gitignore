@@ -1,14 +1,66 @@
-# 忽略所有大型原始与中间数据
-04_data/
-*.bam
-*.bai
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local environments and settings
+.venv/
+venv/
+.env
+.env.*
+.vscode/
+
+# Logs and temporary files
+00_logs/
+*.log
+*.tmp
+*.swp
+slurm-*.out
+.DS_Store
+
+# Raw sequencing data
+*.sra
 *.fastq
 *.fastq.gz
-*.sra
-*.fna
-*.bt2
+*.fq
+*.fq.gz
 
-# 忽略临时缓存
-__pycache__/
-.ipynb_checkpoints/
-*.log
+# Reference genomes and annotations
+*.fa
+*.fa.gz
+*.fasta
+*.fasta.gz
+*.fna
+*.fna.gz
+*.gff
+*.gff.gz
+*.gff3
+*.gff3.gz
+*.gtf
+*.gtf.gz
+*.ebwt
+*.ebwtl
+*.bt2
+*.bt2l
+
+# Alignment files
+*.sam
+*.bam
+*.bai
+*.cram
+*.crai
+
+# Large intermediate arrays
+*.npy
+*.npz
+*.h5
+*.hdf5
+
+# Generated figures
+*.pdf
+
+# Credentials
+*.pem
+*.key

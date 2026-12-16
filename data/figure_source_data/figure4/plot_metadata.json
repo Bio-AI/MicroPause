@@ -1,8 +1,0 @@
-{
-  "style": "restrained NAR-inspired standalone panels",
-  "cnn_seed": 42,
-  "f4_1": "each species panel contains its own Validation/Test line-style key",
-  "f4_2_f4_3": "two pre-specified independently Test-confirmed one-to-one pattern pairs per species; signed CNN contribution logos",
-  "f4_4": "deterministic rank-independent horizontal jitter",
-  "f4_5": "Validation/Test odds-ratio forest plot with 50-kb block-bootstrap confidence intervals; only Test odds ratios are labeled directly"
-}

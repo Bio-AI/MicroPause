@@ -1,0 +1,7 @@
+species	length_bp	cross_split_groups_before	cross_split_groups_after	pairs_before	pairs_after	pairs_removed	train_pairs	val_pairs	test_pairs
+ecoli	51	62	0	94234	94141	93	64908	14939	14294
+ecoli	101	27	0	94234	94141	93	64908	14939	14294
+ecoli	201	0	0	94234	94141	93	64908	14939	14294
+bsub	51	0	0	28160	28160	0	19039	4987	4134
+bsub	101	0	0	28160	28160	0	19039	4987	4134
+bsub	201	0	0	28160	28160	0	19039	4987	4134

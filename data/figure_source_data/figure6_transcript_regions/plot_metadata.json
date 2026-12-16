@@ -1,7 +1,0 @@
-{
-  "figure": "Figure 6: transcript-aware pausing landscape",
-  "claim": "Pause occurrence varies across transcript landmarks, with species-specific regional effects.",
-  "statistics": "Occurrence = shared-summit count per 1,000 covered positions. Effects are rate ratios relative to internal CDS. Whiskers are 95% CIs from 1,000 50-kb genomic-block bootstraps. q values use global BH correction across ten species-by-region contrasts.",
-  "interpretation": "Filled markers indicate BH q < 0.05; open markers indicate q >= 0.05. The linear rate-ratio scale was selected for direct readability around the internal-CDS reference of 1.",
-  "annotation_scope": "Primary mutually exclusive transcript-aware mask: source-tagged RegulonDB GSE117273 candidate transcription units for E. coli and BSGatlas transcript models for B. subtilis, with GFF-completed internal CDS."
-}
